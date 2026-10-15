@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://filmvalue.com/sitemap.xml
